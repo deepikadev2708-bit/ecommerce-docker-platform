@@ -34,7 +34,7 @@ def root():
     return {
         "application": settings.app_name,
         "environment": settings.environment,
-        "status": "running",
+        "status": "running-- Phase 3 test build v2- Phase 3 test build v2",
     }
 
 @app.get("/health")
@@ -68,4 +68,6 @@ def create_order(order: OrderRequest):
         "quantity": order.quantity,
         "unit_price": product["price"],
         "total": total,
+
+#version 2 change
     }
